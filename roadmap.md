@@ -68,6 +68,6 @@
 - [x] Point Open Mind Academy AO to openmindacademyao.com
 - [x] Add a red X failed-stage marker and mark Piscine C Recruta as not passed
 - [x] Move CS50 Business to its current stage and update translation proper-noun guidance
-- [ ] Add the AGRIA Labs logo once it is supplied
-- [ ] Confirm the MeuKubico class, year, and website URL
+- [x] Add the supplied AGRIA Labs logo to experience and featured work
+- [x] Confirm MeuKubico is in development in 13th grade (4th year) and its website is coming soon
 - [x] Redeploy the translation function and verify desktop and mobile rendering

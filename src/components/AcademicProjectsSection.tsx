@@ -27,11 +27,11 @@ const AcademicProjectsSection = () => {
     {
       title: "MeuKubico",
       description:
-        "My final high school research project: a platform where people can find houses for rent, houses for sale, and land for sale in the Zango urban district, in Calumbo, Icolo e Bengo. It brings local property listings into one searchable place.",
+        "My capstone project (TCC), currently in development during my final year of high school, 13th grade (fourth year of the programme). The platform will help people find houses for rent, houses for sale, and land for sale in the Zango urban district, in Calumbo, Icolo e Bengo, bringing local property listings into one searchable place.",
       icon: Building2,
       tags: ["Real Estate", "Marketplace", "Web Platform", "Zango", "Calumbo"],
-      period: "Final Year Research Project (TCC)",
-      role: "Capstone project",
+      period: "13th Grade (4th Year) · In Development",
+      role: "Capstone project (TCC)",
       link: null,
       websiteComingSoon: true,
     },

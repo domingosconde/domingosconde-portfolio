@@ -6,6 +6,7 @@ import andreClassLogo from "@/assets/logos/andreclass.png";
 import construAfricaLogo from "@/assets/logos/construafrica.jpg";
 import beeCoreLogo from "@/assets/logos/beecoresystem.png";
 import leyvLogo from "@/assets/logos/leyvcomercial.jpg";
+import agriaLogo from "@/assets/agria-labs-logo.jpg.asset.json";
 
 
 type Experience = {
@@ -31,7 +32,7 @@ const ExperienceSection = () => {
       description: "I manage projects and coordinate planning and control at an agritech startup. I turn ideas into structured work: scope, schedules, clear responsibilities, progress follow-up, and reporting that keeps the team moving toward measurable results.",
       tags: ["Project Management", "Planning & Control", "AgTech", "Startup Operations"],
       current: true,
-      logo: null,
+      logo: agriaLogo.url,
     },
     {
       title: "Manager & Partner",

@@ -1,10 +1,11 @@
-import { ExternalLink, Sprout } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import openMindLogo from "@/assets/logos/openmindacademy.png";
 import pixelShirtzLogo from "@/assets/logos/pixelshirtz.png";
 import beeCoreLogo from "@/assets/logos/beecoresystem.png";
 import leyvLogo from "@/assets/logos/leyvcomercial.jpg";
 import epossoLogo from "@/assets/logos/eposso-logo.webp";
+import agriaLogo from "@/assets/agria-labs-logo.jpg.asset.json";
 
 type Project = {
   title: string;
@@ -23,8 +24,8 @@ const ProjectsSection = () => {
     {
       title: "AGRIA Labs",
       description: "An agritech startup where I work as Project Manager and Planning and Control Coordinator. I help structure projects, plan the work, and follow delivery so the team can move from idea to measurable results.",
-      image: null,
-      icon: Sprout,
+      image: agriaLogo.url,
+      icon: null,
       tags: ["AgTech", "Project Management", "Planning & Control", "Startup"],
       period: "November 2026 - Present",
       link: "https://hagrialabs.com",
