@@ -11,7 +11,7 @@ const AboutSection = () => {
     {
       icon: Rocket,
       title: "Entrepreneurial Leadership",
-      description: "Co-founder of Bee Core System and NÓDUS English Speak, founder of Open Mind Academy AO, PixelShirtZ, ST Virtual Studio, and Eposso, creator of Shengtian AO, and former partner at LeyV Comercial",
+      description: "Project manager at AGRIA Labs, co-founder of Bee Core System, founder of Open Mind Academy AO, PixelShirtZ, and Eposso, and former partner at LeyV Comercial",
     },
     {
       icon: Users,

@@ -1,17 +1,8 @@
 import { Heart, ExternalLink } from "lucide-react";
 import construAfricaLogo from "@/assets/logos/construafrica.jpg";
-import nodusLogo from "@/assets/logos/nodus.png";
 
 const NonProfitSection = () => {
   const organizations = [
-    {
-      name: "Comunidade NÓDUS English Speak",
-      role: "Co-Founder & Managing Director",
-      description:
-        "A community initiative I co-founded to help young people speak English with greater confidence. We create a supportive environment through guided practice, shared learning, and peer support.",
-      logo: nodusLogo,
-      current: true,
-    },
     {
       name: "Fundação ConstruÁfrica",
       role: "Director of IT & Communication / Finance",
@@ -41,7 +32,7 @@ const NonProfitSection = () => {
           </div>
 
           {/* Organizations Grid */}
-          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div className="grid gap-8 max-w-2xl mx-auto">
             {organizations.map((org, index) => (
               <div
                 key={org.name}

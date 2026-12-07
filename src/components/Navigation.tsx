@@ -17,6 +17,7 @@ const Navigation = () => {
   const navLinks = [
     { href: "#about", label: "About" },
     { href: "#projects", label: "Projects" },
+    { href: "#academic-projects", label: "Academic" },
     { href: "#experience", label: "Experience" },
     { href: "#nonprofit", label: "Non-Profit" },
     { href: "#skills", label: "Skills" },
@@ -43,7 +44,7 @@ const Navigation = () => {
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -57,7 +58,7 @@ const Navigation = () => {
           </div>
 
           {/* Mobile actions */}
-          <div className="md:hidden flex items-center gap-2">
+          <div className="lg:hidden flex items-center gap-2">
             <LanguageSwitcher />
             <button
               className="text-foreground p-2"
@@ -71,7 +72,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-lg border-b border-border">
+          <div className="lg:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-lg border-b border-border">
             <div className="flex flex-col py-4">
               {navLinks.map((link) => (
                 <a

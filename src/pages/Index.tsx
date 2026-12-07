@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ProjectsSection from "@/components/ProjectsSection";
+import AcademicProjectsSection from "@/components/AcademicProjectsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import NonProfitSection from "@/components/NonProfitSection";
 import SkillsSection from "@/components/SkillsSection";
@@ -20,6 +21,7 @@ const Index = () => {
       <HeroSection />
       <AboutSection />
       <ProjectsSection />
+      <AcademicProjectsSection />
       <ExperienceSection />
       <NonProfitSection />
       <SkillsSection />

@@ -1,4 +1,4 @@
-import { Calendar, CheckCircle2, Circle, MapPin, ExternalLink } from "lucide-react";
+import { Calendar, CheckCircle2, Circle, MapPin, ExternalLink, XCircle } from "lucide-react";
 import luanda42Logo from "@/assets/logos/42luanda.png";
 import confucioLogo from "@/assets/logos/confucio.png";
 import harvardAsset from "@/assets/courses/harvard-university.jpg.asset.json";
@@ -7,7 +7,7 @@ import googleAdsAsset from "@/assets/courses/google-ads.jpg.asset.json";
 import metaAsset from "@/assets/courses/meta.jpg.asset.json";
 import pmiAsset from "@/assets/courses/pmi.jpg.asset.json";
 
-type JourneyStatus = "completed" | "current" | "upcoming";
+type JourneyStatus = "completed" | "current" | "upcoming" | "failed";
 
 type Course = {
   title: string;
@@ -29,12 +29,12 @@ const courses: Course[] = [
     format: "Luanda, Angola",
     status: "Ongoing",
     description:
-      "Competing for admission through an intensive peer learning process focused on problem solving, programming, and collaborative work. I completed Discovery Piscine Web and am currently taking Piscine C.",
+      "Competing for admission through an intensive peer learning process focused on problem solving, programming, and collaborative work. I completed Discovery Piscine Web and did not pass the Piscine C Recruta phase, so I am preparing to continue the admissions journey.",
     logos: [luanda42Logo],
     journeyTitle: "Admissions progress",
     journey: [
       { label: "Discovery Piscine Web", status: "completed" },
-      { label: "Piscine C", status: "current" },
+      { label: "Piscine C Recruta", status: "failed" },
       { label: "Student Selection", status: "upcoming" },
     ],
   },
@@ -69,8 +69,8 @@ const courses: Course[] = [
       { label: "Analyzing Algorithms", status: "completed" },
       { label: "Designing Data Structures", status: "completed" },
       { label: "Practicing Programming", status: "completed" },
-      { label: "Awakening Artificial Intelligence", status: "current" },
-      { label: "Implementing the Internet", status: "upcoming" },
+      { label: "Awakening Artificial Intelligence", status: "completed" },
+      { label: "Implementing the Internet", status: "current" },
       { label: "Weaving the Web", status: "upcoming" },
       { label: "Deploying Databases", status: "upcoming" },
       { label: "Securing Systems", status: "upcoming" },
@@ -271,6 +271,8 @@ const ProfessionalCoursesSection = () => {
                         <div key={step.label} className="flex items-center gap-1.5">
                           {step.status === "completed" ? (
                             <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
+                          ) : step.status === "failed" ? (
+                            <XCircle className="w-4 h-4 text-destructive shrink-0" />
                           ) : step.status === "current" ? (
                             <div className="relative shrink-0">
                               <Circle className="w-4 h-4 text-primary fill-primary/20" />

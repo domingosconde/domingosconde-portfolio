@@ -1,12 +1,9 @@
-import { ExternalLink, MapPin } from "lucide-react";
+import { ExternalLink, Sprout } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import openMindLogo from "@/assets/logos/openmindacademy.png";
 import pixelShirtzLogo from "@/assets/logos/pixelshirtz.png";
 import beeCoreLogo from "@/assets/logos/beecoresystem.png";
 import leyvLogo from "@/assets/logos/leyvcomercial.jpg";
-import nodusLogo from "@/assets/logos/nodus.png";
-import shengtianLogo from "@/assets/logos/shengtian-ao.jpg";
-import stVirtualStudioLogo from "@/assets/logos/st-virtual-studio-logo.webp";
 import epossoLogo from "@/assets/logos/eposso-logo.webp";
 
 type Project = {
@@ -24,14 +21,13 @@ type Project = {
 const ProjectsSection = () => {
   const projects: Project[] = [
     {
-      title: "ST Virtual Studio",
-      description: "A creative digital studio I founded, focused on design, visual communication, and digital solutions for companies and brands. Services include graphic design and visual identity, web design and UX/UI, video editing and motion design, social media management, and paid traffic.",
-      image: stVirtualStudioLogo,
-      icon: null,
-      tags: ["Creative Studio", "Graphic Design", "UX/UI", "Motion Design", "Social Media", "Paid Traffic"],
+      title: "AGRIA Labs",
+      description: "An agritech startup where I work as Project Manager and Planning and Control Coordinator. I help structure projects, plan the work, and follow delivery so the team can move from idea to measurable results.",
+      image: null,
+      icon: Sprout,
+      tags: ["AgTech", "Project Management", "Planning & Control", "Startup"],
       period: "November 2026 - Present",
-      link: null,
-      websiteComingSoon: true,
+      link: "https://hagrialabs.com",
       featured: true,
     },
     {
@@ -43,15 +39,6 @@ const ProjectsSection = () => {
       period: "In Development",
       link: null,
       websiteComingSoon: true,
-      featured: true,
-    },
-    {
-      title: "Shengtian AO",
-      description: "An AI assistant I created to give small farmers practical access to agricultural guidance. It answers questions through WhatsApp and SMS, helping people in areas with limited internet coverage when an agronomist is not readily available.",
-      image: shengtianLogo,
-      icon: null,
-      tags: ["Artificial Intelligence", "Agriculture", "WhatsApp", "SMS", "Social Impact"],
-      link: "https://shengtianao.lovable.app",
       featured: true,
     },
     {
@@ -82,7 +69,7 @@ const ProjectsSection = () => {
       image: openMindLogo,
       icon: null,
       tags: ["Education", "Administration", "Management"],
-      link: "https://openmindacademyao.lovable.app",
+      link: "https://openmindacademyao.com",
       featured: true,
     },
     {
@@ -94,26 +81,6 @@ const ProjectsSection = () => {
       link: null,
       websiteComingSoon: true,
       featured: true,
-    },
-    {
-      title: "Comunidade NÓDUS English Speak",
-      description: "A community initiative I co-founded to help young people speak English with confidence through guided practice, shared learning, and peer support. I serve as Co-Founder and Managing Director.",
-      image: nodusLogo,
-      icon: null,
-      tags: ["Education", "Community", "Leadership", "English"],
-      link: null,
-      websiteComingSoon: true,
-      featured: true,
-    },
-    {
-      title: "ClinEncontra",
-      description: "My high school web project for mapping healthcare clinics across the Zango neighbourhoods in Luanda and gathering community needs through a structured assessment form. I led the scope, data model, and team coordination.",
-      image: null,
-      icon: MapPin,
-      tags: ["React", "TypeScript", "Tailwind", "Google Maps API", "Civic Tech"],
-      link: null,
-      websiteComingSoon: true,
-      featured: false,
     },
   ];
 

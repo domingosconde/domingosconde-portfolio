@@ -32,7 +32,7 @@
 
 - [x] Remove MIT and Stanford courses from Professional Courses
 - [x] Retitle the Meta course to Privacy and Data Protection Across Meta Technologies
-- [x] Add verified official stage timelines to courses (42 Luanda, HSK pathway, five CS50 courses, Meta)
+- [x] Add verified official stage timelines to courses (42 Luanda, HSK pathway, five CS50 courses, Google Ads Apps, Meta)
 - [x] Add the PMI course to Professional Courses with certificate link
 - [x] Add ST Virtual Studio and Eposso to Featured Work and About
 - [x] Update skills, SEO metadata, and translation proper nouns
@@ -59,3 +59,15 @@
 - [x] Add the ECS robotics and prototyping certificate with three supplied logos
 - [x] Update relevant skills and About with supported workshop participation
 - [x] Verify the certificate link and desktop/mobile presentation
+
+# December 2026 experience and project changes
+
+- [x] Remove ST Virtual Studio, NÓDUS, Sacamadesso Lirical, Galp via ASIS, and Shengtian AO from experience, projects, social impact, About, and SEO
+- [x] Add AGRIA Labs as a current role and featured project (November 2026 - Present, hybrid in Luanda)
+- [x] Create the Academic Projects section with ClinEncontra (12th grade, live URL) and MeuKubico (TCC)
+- [x] Point Open Mind Academy AO to openmindacademyao.com
+- [x] Add a red X failed-stage marker and mark Piscine C Recruta as not passed
+- [x] Move CS50 Business to its current stage and update translation proper-noun guidance
+- [ ] Add the AGRIA Labs logo once it is supplied
+- [ ] Confirm the MeuKubico class, year, and website URL
+- [x] Redeploy the translation function and verify desktop and mobile rendering

@@ -4,11 +4,8 @@ import roseEnglishLogo from "@/assets/logos/roseenglish.jpg";
 import openMindLogo from "@/assets/logos/openmindacademy.png";
 import andreClassLogo from "@/assets/logos/andreclass.png";
 import construAfricaLogo from "@/assets/logos/construafrica.jpg";
-import nodusLogo from "@/assets/logos/nodus.png";
 import beeCoreLogo from "@/assets/logos/beecoresystem.png";
 import leyvLogo from "@/assets/logos/leyvcomercial.jpg";
-import galpLogo from "@/assets/logos/galp.png";
-import asisLogo from "@/assets/logos/asis.png";
 
 
 type Experience = {
@@ -27,16 +24,14 @@ type Experience = {
 const ExperienceSection = () => {
   const experiences: Experience[] = [
     {
-      title: "Agente Comercial Galp Energia (Call Center Seller / Outbound)",
-      company: "Galp Energia via ASIS (Asisera Lda)",
-      location: "Remote",
-      period: "September 2026 - Present",
-      description: "Remote outbound sales agent for Galp Energia, handling customer outreach, argumentation, and closing energy contracts on behalf of Galp through an authorized commercial partnership.",
-      note: "Onboarding began in September 2026; outbound sales begin October 1, 2026.",
-      tags: ["Sales", "Outbound", "Customer Communication", "Energy Sector"],
+      title: "Project Manager & Planning and Control Coordinator",
+      company: "AGRIA Labs",
+      location: "Luanda, Angola (Hybrid)",
+      period: "November 2026 - Present",
+      description: "I manage projects and coordinate planning and control at an agritech startup. I turn ideas into structured work: scope, schedules, clear responsibilities, progress follow-up, and reporting that keeps the team moving toward measurable results.",
+      tags: ["Project Management", "Planning & Control", "AgTech", "Startup Operations"],
       current: true,
-      logo: galpLogo,
-      logo2: asisLogo,
+      logo: null,
     },
     {
       title: "Manager & Partner",
@@ -73,24 +68,6 @@ const ExperienceSection = () => {
       description: "I directed the IT and Communication department and the Finance department at this NGO. My responsibilities included digital infrastructure, internal communications, financial reporting, and organisational planning.",
       current: false,
       logo: construAfricaLogo,
-    },
-    {
-      title: "Co-Founder & Managing Director",
-      company: "Comunidade NÓDUS English Speak",
-      location: "Angola",
-      period: "2025 - Present",
-      description: "I co-founded and manage a community initiative that helps young people speak English with confidence through guided practice, shared learning, and peer support.",
-      current: true,
-      logo: nodusLogo,
-    },
-    {
-      title: "Co-Founder & Manager/Agent",
-      company: "Sacamadesso Lirical",
-      location: "Angola",
-      period: "2025 - Present",
-      description: "I co-founded and manage a community of local musicians working across rap, RnB, trap, pop, and Afrobeat. I handle documentation, social media, and artist coordination.",
-      current: true,
-      logo: null,
     },
     {
       title: "Online English Teacher",
