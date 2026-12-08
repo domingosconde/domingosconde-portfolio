@@ -73,7 +73,7 @@ const SkillsSection = () => {
     {
       name: "Digital Automation & Social Media Management",
       level: "Intermediate",
-      context: "Designing automation workflows and managing social channels for clients through Bee Core System and ST Virtual Studio.",
+      context: "Designing automation workflows and managing social channels for businesses and individuals through Bee Core System.",
       icon: Globe,
     },
     {
@@ -85,20 +85,26 @@ const SkillsSection = () => {
     {
       name: "Graphic Design & Visual Identity",
       level: "Intermediate",
-      context: "Brand identity, layouts, and visual systems for companies and brands through ST Virtual Studio.",
+      context: "Visual identity and creative direction for PixelShirtZ and LeyV Comercial campaigns.",
       icon: Palette,
     },
     {
       name: "Video Editing & Motion Design",
       level: "Beginner",
-      context: "Video editing and motion graphics for visual communication through ST Virtual Studio services.",
+      context: "Short video and motion content for brand and social media communication in my own ventures.",
       icon: Clapperboard,
     },
     {
       name: "Product & Platform Planning",
       level: "Intermediate",
-      context: "Defining scope, features, and booking flows for Eposso, a salon scheduling platform for Huambo Province.",
+      context: "Defining scope and user flows for Eposso salon bookings, Open Mind Academy AO's five step personalised onboarding, and ClinEncontra's search, compare, and book clinic journey.",
       icon: CalendarClock,
+    },
+    {
+      name: "AI & Data Driven Project Delivery",
+      level: "Beginner",
+      context: "Planning and controlling software and applied AI projects at AGRIA Labs, including agritech products that use geospatial, climate, drone, and sensor data.",
+      icon: Globe,
     },
   ];
 
@@ -106,7 +112,7 @@ const SkillsSection = () => {
     {
       name: "Sales & Customer Communication",
       description:
-        "Preparing for remote outbound customer outreach and energy contract sales for Galp Energia through ASIS (Asisera Lda); onboarding began in September 2026.",
+        "Explains offers clearly and guides prospects from first contact to decision, from Open Mind Academy AO assessments and plans to PixelShirtZ customers.",
       icon: MessageSquare,
     },
     {

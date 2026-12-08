@@ -23,10 +23,10 @@ const ProjectsSection = () => {
   const projects: Project[] = [
     {
       title: "AGRIA Labs",
-      description: "An agritech startup where I work as Project Manager and Planning and Control Coordinator. I help structure projects, plan the work, and follow delivery so the team can move from idea to measurable results.",
+      description: "A software engineering and applied AI lab focused on agriculture, business, and public institutions in Angola. Its products include Agriia for precision agriculture, Aeroterra for drone monitoring, Bioma for smart greenhouses, and Fauniq for livestock tracking. As Project Manager and Planning and Control Coordinator, I turn these initiatives into scoped, scheduled, measurable delivery, from proof of concept to launch.",
       image: agriaLogo.url,
       icon: null,
-      tags: ["AgTech", "Project Management", "Planning & Control", "Startup"],
+      tags: ["AgTech", "Applied AI", "Project Management", "Planning & Control"],
       period: "November 2026 - Present",
       link: "https://hagrialabs.com",
       featured: true,
@@ -66,10 +66,10 @@ const ProjectsSection = () => {
     },
     {
       title: "Open Mind Academy AO",
-      description: "A hybrid English academy that I founded and manage. I oversee student records, scheduling, documentation, internal coordination, and the daily learning experience.",
+      description: "An English academy I founded and manage, offering six month programmes personalised with AI and taught by people. Each learner starts with an assessment of level, profession, and goals, then follows a weekly rhythm of Grammar Lab, a personalised live class, and a community meeting. I oversee operations, team coordination, and the learner experience.",
       image: openMindLogo,
       icon: null,
-      tags: ["Education", "Administration", "Management"],
+      tags: ["EdTech", "AI Personalised Learning", "Education", "Management"],
       link: "https://openmindacademyao.com",
       featured: true,
     },

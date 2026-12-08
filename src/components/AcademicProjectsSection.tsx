@@ -17,7 +17,7 @@ const AcademicProjectsSection = () => {
     {
       title: "ClinEncontra",
       description:
-        "A web application that maps healthcare clinics across the Zango neighbourhoods in Luanda and gathers community needs through a structured assessment form. I led the scope, the data model, and team coordination.",
+        "A web application that helps people find the right clinic with confidence. Users search clinics by name or on an interactive map sorted by proximity, compare location, contacts, ratings, and verification status, then open a profile to book. I led the scope, the data model, and team coordination.",
       icon: MapPin,
       tags: ["React", "TypeScript", "Tailwind", "Google Maps API", "Civic Tech"],
       period: "12th Grade",
