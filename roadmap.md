@@ -71,3 +71,7 @@
 - [x] Add the supplied AGRIA Labs logo to experience and featured work
 - [x] Confirm MeuKubico is in development in 13th grade (4th year) and its website is coming soon
 - [x] Redeploy the translation function and verify desktop and mobile rendering
+
+# Confirmed company name
+
+- [x] Use HAGRIA LABS in experience, projects, About, skill context, and SEO without changing skill levels

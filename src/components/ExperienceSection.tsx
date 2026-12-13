@@ -26,7 +26,7 @@ const ExperienceSection = () => {
   const experiences: Experience[] = [
     {
       title: "Project Manager & Planning and Control Coordinator",
-      company: "AGRIA Labs",
+      company: "HAGRIA LABS",
       location: "Luanda, Angola (Hybrid)",
       period: "November 2026 - Present",
       description: "I manage projects and coordinate planning and control at an agritech startup. I turn ideas into structured work: scope, schedules, clear responsibilities, progress follow-up, and reporting that keeps the team moving toward measurable results.",

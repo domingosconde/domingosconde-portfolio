@@ -22,7 +22,7 @@ type Project = {
 const ProjectsSection = () => {
   const projects: Project[] = [
     {
-      title: "AGRIA Labs",
+      title: "HAGRIA LABS",
       description: "A software engineering and applied AI lab focused on agriculture, business, and public institutions in Angola. Its products include Agriia for precision agriculture, Aeroterra for drone monitoring, Bioma for smart greenhouses, and Fauniq for livestock tracking. As Project Manager and Planning and Control Coordinator, I turn these initiatives into scoped, scheduled, measurable delivery, from proof of concept to launch.",
       image: agriaLogo.url,
       icon: null,

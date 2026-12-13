@@ -103,7 +103,7 @@ const SkillsSection = () => {
     {
       name: "AI & Data Driven Project Delivery",
       level: "Beginner",
-      context: "Planning and controlling software and applied AI projects at AGRIA Labs, including agritech products that use geospatial, climate, drone, and sensor data.",
+      context: "Planning and controlling software and applied AI projects at HAGRIA LABS, including agritech products that use geospatial, climate, drone, and sensor data.",
       icon: Globe,
     },
   ];
