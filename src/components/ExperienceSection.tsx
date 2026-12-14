@@ -7,6 +7,7 @@ import construAfricaLogo from "@/assets/logos/construafrica.jpg";
 import beeCoreLogo from "@/assets/logos/beecoresystem.png";
 import leyvLogo from "@/assets/logos/leyvcomercial.jpg";
 import agriaLogo from "@/assets/agria-labs-logo.jpg.asset.json";
+import gdgLuandaLogo from "@/assets/logos/gdg-luanda.png.asset.json";
 
 
 type Experience = {
@@ -33,6 +34,16 @@ const ExperienceSection = () => {
       tags: ["Project Management", "Planning & Control", "AgTech", "Startup Operations"],
       current: true,
       logo: agriaLogo.url,
+    },
+    {
+      title: "Volunteer & Event Support",
+      company: "Google Developers Group Luanda",
+      location: "Luanda, Angola",
+      period: "December 2026",
+      description: "I volunteered at Dev Fest 2026, a developer community event organised by Google Developers Group Luanda. I supported participants throughout the day, assisted moderators and speakers, and helped with stock management behind the scenes.",
+      tags: ["Event Support", "Community", "Participant Assistance", "Stock Management"],
+      current: false,
+      logo: gdgLuandaLogo.url,
     },
     {
       title: "Manager & Partner",

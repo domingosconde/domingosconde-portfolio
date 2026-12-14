@@ -83,7 +83,7 @@ const AboutSection = () => {
                 <span className="text-foreground font-medium">Luanda, Angola</span>.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                 My work spans education, e-commerce, digital services, and social impact. I bring structure to ideas, clarify responsibilities, and help teams move from planning to consistent delivery.
+                 My work spans education, e-commerce, digital services, and social impact, including volunteer support at developer community events in Luanda. I bring structure to ideas, clarify responsibilities, and help teams move from planning to consistent delivery.
               </p>
             </div>
 

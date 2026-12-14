@@ -75,3 +75,10 @@
 # Confirmed company name
 
 - [x] Use HAGRIA LABS in experience, projects, About, skill context, and SEO without changing skill levels
+
+# December 2026 volunteer experience
+
+- [x] Add Google Developers Group Luanda volunteer role for Dev Fest 2026 to the experience timeline with its supplied logo
+- [x] Add the same volunteer role to the Social Impact section
+- [x] Align About copy, SEO keywords, and translation proper-noun guidance
+- [x] Redeploy the translation function and verify desktop and mobile rendering

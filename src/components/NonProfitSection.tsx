@@ -1,5 +1,6 @@
 import { Heart, ExternalLink } from "lucide-react";
 import construAfricaLogo from "@/assets/logos/construafrica.jpg";
+import gdgLuandaLogo from "@/assets/logos/gdg-luanda.png.asset.json";
 
 const NonProfitSection = () => {
   const organizations = [
@@ -10,6 +11,15 @@ const NonProfitSection = () => {
       description:
         "An organisation focused on social development in Africa. I directed the IT and Communication department and the Finance department, managing digital infrastructure, communication planning, and financial operations.",
       logo: construAfricaLogo,
+      current: false,
+    },
+    {
+      name: "Google Developers Group Luanda",
+      role: "Volunteer & Event Support",
+      period: "December 2026",
+      description:
+        "A developer community that organises technical events in Luanda. I volunteered at Dev Fest 2026, supporting participants, assisting moderators and speakers, and helping with stock management.",
+      logo: gdgLuandaLogo.url,
       current: false,
     },
   ];
