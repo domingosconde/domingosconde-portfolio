@@ -78,25 +78,6 @@ const courses: Course[] = [
     ],
   },
   {
-    title: "CS50's Introduction to Artificial Intelligence with Python",
-    institution: "Harvard University",
-    format: "Online",
-    status: "Ongoing",
-    description:
-      "Studying the concepts and algorithms behind modern artificial intelligence, including search, machine learning, neural networks, and natural language, through hands-on Python projects.",
-    logos: [harvardAsset.url],
-    journeyTitle: "Course weeks",
-    journey: [
-      { label: "Search", status: "current" },
-      { label: "Knowledge", status: "upcoming" },
-      { label: "Uncertainty", status: "upcoming" },
-      { label: "Optimization", status: "upcoming" },
-      { label: "Learning", status: "upcoming" },
-      { label: "Neural Networks", status: "upcoming" },
-      { label: "Language", status: "upcoming" },
-    ],
-  },
-  {
     title: "CS50's Introduction to Cybersecurity",
     institution: "Harvard University",
     format: "Online",
