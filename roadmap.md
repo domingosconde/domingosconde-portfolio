@@ -72,6 +72,13 @@
 - [x] Confirm MeuKubico is in development in 13th grade (4th year) and its website is coming soon
 - [x] Redeploy the translation function and verify desktop and mobile rendering
 
+# December 2026 CS50 course selection
+
+- [x] Mark every CS50 Business lesson completed and certificate pending
+- [x] Keep only CS50 Business, CS50 AI, and CS50 Cybersecurity
+- [x] Verify the updated course cards on desktop and mobile
+- [x] Confirm the CS50 Cybersecurity progress with the user and mark it Ongoing
+
 # Confirmed company name
 
 - [x] Use HAGRIA LABS in experience, projects, About, skill context, and SEO without changing skill levels
