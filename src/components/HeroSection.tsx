@@ -9,10 +9,10 @@ const HeroSection = () => {
         <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary/5 rounded-full blur-3xl animate-pulse-soft delay-300" />
       </div>
 
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-6 pt-24 pb-16 sm:py-28 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/50 rounded-full border border-primary/20 mb-8 opacity-0 animate-fade-up">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/50 rounded-full border border-primary/20 mb-6 sm:mb-8 opacity-0 animate-fade-up">
             <Briefcase className="w-4 h-4 text-primary" />
             <span className="text-accent-foreground text-sm font-medium">
               Project Manager
@@ -20,13 +20,13 @@ const HeroSection = () => {
           </div>
 
           {/* Main Title */}
-          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-accent-foreground mb-6 opacity-0 animate-fade-up delay-100">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold text-accent-foreground mb-6 opacity-0 animate-fade-up delay-100">
             Hey, I am
             <span className="block text-gradient mt-2">Domingos Conde</span>
           </h1>
 
           {/* Subtitle */}
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12 opacity-0 animate-fade-up delay-200 leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 sm:mb-12 opacity-0 animate-fade-up delay-200 leading-relaxed">
             I am a{" "}
             <span className="text-primary font-medium">Project Manager</span> experienced in{" "}
             <span className="text-primary font-medium">team leadership</span>,{" "}
@@ -36,16 +36,16 @@ const HeroSection = () => {
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 opacity-0 animate-fade-up delay-300">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 opacity-0 animate-fade-up delay-300">
             <a
               href="#about"
-              className="px-8 py-4 bg-primary text-primary-foreground rounded-lg font-medium transition-all duration-300 hover:glow-primary hover:scale-105"
+              className="px-8 py-3 sm:py-4 bg-primary text-primary-foreground rounded-lg font-medium transition-all duration-300 hover:glow-primary hover:scale-105"
             >
               Learn More
             </a>
             <a
               href="#contact"
-              className="px-8 py-4 border border-accent-foreground/20 text-accent-foreground rounded-lg font-medium transition-all duration-300 hover:bg-accent-foreground/10"
+              className="px-8 py-3 sm:py-4 border border-accent-foreground/20 text-accent-foreground rounded-lg font-medium transition-all duration-300 hover:bg-accent-foreground/10"
             >
               Get in Touch
             </a>
@@ -53,10 +53,10 @@ const HeroSection = () => {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 opacity-0 animate-fade-in delay-500">
+        <div className="mt-8 sm:mt-12 flex justify-center opacity-0 animate-fade-in delay-500">
           <a
             href="#about"
-            className="flex flex-col items-center gap-2 text-accent-foreground/50 hover:text-primary transition-colors"
+            className="flex flex-col items-center gap-2 text-accent-foreground/70 hover:text-primary transition-colors"
           >
             <span className="text-xs uppercase tracking-widest">Scroll</span>
             <ArrowDown className="w-5 h-5 animate-float" />

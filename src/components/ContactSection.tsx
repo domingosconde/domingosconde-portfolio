@@ -117,14 +117,14 @@ const ContactSection = () => {
                     <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
                       <item.icon className="w-5 h-5 text-primary" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-sm text-muted-foreground mb-1">
                         {item.label}
                       </p>
                       {item.href ? (
                         <a
                           href={item.href}
-                          className="text-foreground font-medium hover:text-primary transition-colors"
+                          className="break-all text-sm sm:text-base text-foreground font-medium leading-relaxed hover:text-primary transition-colors"
                         >
                           {item.value}
                         </a>

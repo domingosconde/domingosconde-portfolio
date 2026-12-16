@@ -89,3 +89,11 @@
 - [x] Add the same volunteer role to the Social Impact section
 - [x] Align About copy, SEO keywords, and translation proper-noun guidance
 - [x] Redeploy the translation function and verify desktop and mobile rendering
+
+# December 2026 visual refinements
+
+- [x] Apply the dark green theme consistently across all sections and improve text contrast
+- [x] Prevent hero scroll-indicator overlap and header wrapping at intermediate widths
+- [x] Wrap the contact email safely on narrow screens
+- [x] Add the five official CS50 Cybersecurity lectures, with Securing Accounts current
+- [x] Verify the updated page at mobile, intermediate, and desktop widths

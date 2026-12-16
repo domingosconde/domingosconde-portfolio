@@ -38,13 +38,13 @@ const Navigation = () => {
         <div className="flex items-center justify-between">
           <a
             href="#"
-            className="font-display text-xl font-semibold text-foreground hover:text-primary transition-colors"
+            className="shrink-0 whitespace-nowrap font-display text-xl font-semibold text-foreground hover:text-primary transition-colors"
           >
             Domingos Conde
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-4 xl:gap-6">
+          <div className="hidden xl:flex items-center gap-4 2xl:gap-6">
             {navLinks.map((link) => (
               <a
                 key={link.href}
@@ -58,7 +58,7 @@ const Navigation = () => {
           </div>
 
           {/* Mobile actions */}
-          <div className="lg:hidden flex items-center gap-2">
+          <div className="xl:hidden flex items-center gap-2">
             <LanguageSwitcher />
             <button
               className="text-foreground p-2"
@@ -72,7 +72,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-lg border-b border-border">
+          <div className="xl:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-lg border-b border-border">
             <div className="flex flex-col py-4">
               {navLinks.map((link) => (
                 <a

@@ -104,6 +104,14 @@ const courses: Course[] = [
     description:
       "An introduction to protecting accounts, data, systems, and software, preserving privacy, and evaluating cybersecurity risks and trade-offs for personal and professional use.",
     logos: [harvardAsset.url],
+    journeyTitle: "Course lectures",
+    journey: [
+      { label: "Securing Accounts", status: "current" },
+      { label: "Securing Data", status: "upcoming" },
+      { label: "Securing Systems", status: "upcoming" },
+      { label: "Securing Software", status: "upcoming" },
+      { label: "Preserving Privacy", status: "upcoming" },
+    ],
   },
   {
     title: "Google Ads Apps Certification",
@@ -222,12 +230,12 @@ const ProfessionalCoursesSection = () => {
                               <div className="absolute inset-0 rounded-full bg-primary animate-ping opacity-30" />
                             </div>
                           ) : (
-                            <Circle className="w-4 h-4 text-muted-foreground/40 shrink-0" />
+                            <Circle className="w-4 h-4 text-muted-foreground/60 shrink-0" />
                           )}
                           <span
                             className={`text-[11px] leading-tight ${
                               step.status === "upcoming"
-                                ? "text-muted-foreground/60"
+                                ? "text-muted-foreground/75"
                                 : "text-foreground font-medium"
                             }`}
                           >
